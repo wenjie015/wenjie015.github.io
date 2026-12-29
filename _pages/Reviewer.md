@@ -42,6 +42,7 @@ Journals Reviewer
 * Electrochimica Acta
 * Green Energy and Intelligent Transportation
 * Journal of Power Sources
+* Sustainable Energy Technologies and Assessments
 * International Journal of Robust and Nonlinear Control
 * International Journal of Fatigue
 * Energy and AI
