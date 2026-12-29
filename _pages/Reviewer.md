@@ -14,7 +14,7 @@ Reviewer of [Mathematical Reviews](https://www.ams.org/mr-database), American Ma
 Guest Editor of Special Issue "[Advanced Control Methodologies for Quantum Systems](https://www.mdpi.com/journal/information/special_issues/WH0YS8QM8K)" of [Information](https://www.mdpi.com/journal/information)
 ======
 
-教育部全国本科毕业论文（设计）抽检评审专家, 2025 [聘书](http://wenjie015.github.io/files/MoEPingShu2025.png)
+教育部全国本科毕业论文（设计）抽检评审专家, 2025 [聘书](http://wenjie015.github.io/files/MoEPingShu2025.png), 2026 [聘书](http://wenjie015.github.io/files/MoEPingShu2026.png)
 ======
 
 Journal of Measurement Science and Instrumentation 2025年度[**优秀审稿人**](http://wenjie015.github.io/files/JMSI2025.jpg)
